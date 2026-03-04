@@ -1,0 +1,3 @@
+/home/cole/Desktop/projects/cole_db/build/CMakeFiles/database.dir
+/home/cole/Desktop/projects/cole_db/build/CMakeFiles/edit_cache.dir
+/home/cole/Desktop/projects/cole_db/build/CMakeFiles/rebuild_cache.dir
